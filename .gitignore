@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+runs/
+fixed/
+*.jsonl
+*.log
+*.pid
+*.pem
+*.key
+*.json
