@@ -75,7 +75,7 @@ flowchart LR
 
 ## 在上游项目中重跑
 
-在 Linux 上使用 Python 3.11。以下假设两个仓库位于同一父目录。请先按[上游运行指南](https://github.com/ljs958/ljs11111/blob/453b80328c54e3ccae5d3f3795c7a4abaf02c187/docs/运行与验证.md)安装依赖、FGWAlign、CoEvolve、ALFWorld 0.4.2 和 TextWorld 1.7.0，准备游戏数据和兼容 OpenAI 的 Qwen/Qwen3.5-9B 服务。脚本连接你指定的模型服务。请使用有权限的空闲资源。
+在 Linux 上使用 Python 3.11。以下假设两个仓库位于同一父目录。按[上游运行指南](https://github.com/ljs958/ljs11111/blob/453b80328c54e3ccae5d3f3795c7a4abaf02c187/docs/运行与验证.md)安装依赖、FGWAlign、CoEvolve、ALFWorld 0.4.2 和 TextWorld 1.7.0，准备游戏数据和兼容 OpenAI 的 Qwen/Qwen3.5-9B 服务。脚本连接你指定的模型服务。请使用有权限的空闲资源。
 
 ```bash
 # 从本仓库根目录开始
